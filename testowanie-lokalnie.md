@@ -1,18 +1,24 @@
-En phase de développement, vous aurez besoin de tester une version non _packagée_ de l’extension. Avant de la charger dans votre navigateur, lancez la commande `npm run webext` pour _packager_ votre travail.
+Podczas rozwoju, będziesz musiał przetestować niepakowaną wersję. Zanim załadujesz ją do przeglądarki, najpierw uruchom `npm run webext`, aby spakować swoją pracę.
 
 ## Firefox
 
-1. Ouvrez `about:debugging` dans un nouvel onglet ;
-2. Cliquez sur « Charger un module temporaire » ;
-3. Sélectionnez l’archive `a11ycss-webextension-firefox.zip` dans le répertoire où vous avez cloné le dépôt du projet **a11y.css** ;
-4. Et voilà, l’extension fonctionne.
+1. Otwórz w nowej karcie `about:debugging`
+2. Wybierz "**Załaduj tymczasowy dodatek...**"
+3. Pobierz plik `a11ycss-wextension-firefox.zip` z folderu, do którego skopiowałeś projekt **a11y.css**.
+   ![The “About: debugging panel”](readme_images/about_debugging.png)
+4. I *voilà*, rozszerzenie działa.
+   ![Tikona na pasku narzędziowym Firefoksa, wśród innych przyjaciół](readme_images/webext_icon_running.png)
 
-Vous pouvez désormais utiliser la console du navigateur à l’aide de `Ctrl+Shift+J`, pour voir ce qu’il se passe. 
+Następnie możesz uruchomić konsolę przeglądarki `Ctrl+Shift+J`, aby zobaczyć, co się dzieje. Możesz zobaczyć kilka błędów, które nie będą miały miejsca, gdy aplikacja zostanie prawidłowo spakowana i rozprowadzona. Zostań z nami.
+
+
 
 ## Chrome
 
-1. Ouvrez `chrome://extensions/` dans un nouvel onglet ;
-2. Cliquez sur « Mode développeur » en haut à droite ;
-3. Cliquez sur « Charger l’extension non empaquetée » ;
-4. Sélectionnez l’archive `a11ycss-webextension-chrome.zip` dans le répertoire où vous avez cloné le dépôt du projet **a11y.css** ;
-5. Et voilà, l’extension fonctionne.
+1. Otwórz w nowej karcie `chrome://extensions/` 
+2. Włącz opcję: "**developer mode**".
+3. Wybierz: "**Załaduj rozpakowane**"
+3. Pobierz plik `a11ycss-webextension-chrome.zip`.
+   ![The “About: debugging panel”](readme_images/chrome_extension_load.png)
+4. I *voilà*, rozszerzenie działa.
+   ![“Rozszerzenie Chrome”](readme_images/chrome_extension.PNG)
