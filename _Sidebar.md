@@ -10,7 +10,7 @@
   * [Dokumentacja](dokumentacja)
   * [Tłumaczenia](tlumaczenia)
 * [Rozsdzerzenia przeglądarek](rozszerzenia-przegladarek)
-  * [Lokalizacja](localizacja)
+  * [Lokalizacja](lokalizacja)
   * [Opracowanie](opracowanie-rozszerzen)
   * [Testowanie lokalnie](testowanie-lokalnie)
 * [Podziękowania](podziekowania)
