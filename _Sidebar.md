@@ -1,6 +1,6 @@
 # Polski
 
-* [Start](Start)
+* [Start](Home)
 * [Wykorzystanie](Wykorzystanie)
   * [Dostosowanie](Dostosowanie)
   * [Projekty korzystające z a11y.css](Projekty-korzsytajace-z-a11y.css)
@@ -18,7 +18,7 @@
 
 # English
 
-* [Home](Home)
+* [Home](Home-en)
 * [Usage](Usage)
   * [Customise](Customise)
   * [Projects using a11y.css](Projects-using-a11y.css)
