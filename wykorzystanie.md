@@ -17,10 +17,6 @@ Ponadto rozszerzenie przeglądarek umożliwiają:
 * zapamiętywanie ustawień dla każdej karty,
 * automatyczną aktualizację w tle.
 
-## Bookmarklet
-
-You can easily use the latest version of this stylesheet by adding this *bookmarklet* to your bookmarks:
-
 ### Skryptozakładka
 
 Możesz z łatwością korzystać z najnowszej wersji tego arkusza stylów, dodając ten bookmarklet do swoich zakładek:
