@@ -1,4 +1,4 @@
-## Konfiguracja minilanego poziomu powiadomień
+## Konfiguracja minimalnego poziomu alertów
 
 Możesz teraz dostosować plik wynikowy, określając minimalny próg wagi powiadomień. Musisz tylko dostosować pojedynczy parametr w `set-minimum-level(..)` w domieszcze Sass. Poziomy są łączone i odzwierciedlają nazwy tematów:
 
@@ -16,7 +16,7 @@ Podziękowania dla [@HugoGiraudel](https://twitter.com/HugoGiraudel) w [#69](htt
 
 Możliwe jest wyłączenie niektórych określonych testów, jeśli zbudujesz własny plik a11y.css za pomocą domieszki `disable-tests(..)`.
 
-Na przykład, jeśli chcesz wyłączyć błędy dotyczące bałaganu z tabindex i brakującego atrybutu href, użyj poelcenia:
+Na przykład, jeśli chcesz wyłączyć błędy dotyczące bałaganu z `tabindex` i brakującego atrybutu `href`, użyj polecenia:
 
 ```scss
 @include disable-tests('error:tab-order', 'error:no-href');
@@ -26,7 +26,7 @@ Dokładne nazwy kluczy można znaleźć w plikach JSON w folderze `locales/`.
 
 Podziękowania dla [@HugoGiraudel](https://twitter.com/HugoGiraudel) w [#69](https://github.com/ffoodd/a11y.css/issues/113).
 
-*Uwaga*: Rekomenduję użyć tego domieszki na końcu pliku `_all.scss`. W ten sposób wyłączone testy znikną z każdego wygenerowanego CSS.
+*Uwaga*: Rekomenduję użyć tej domieszki na końcu pliku `_all.scss`. W ten sposób wyłączone testy znikną z każdego wygenerowanego CSS.
 
 ## Dostosowywanie kolorów
 
@@ -48,7 +48,7 @@ Ze względu na bardzo długą listę selektorów do przetestowania, [są one pod
 
 ### Selektor anulujący
 
-Gdy sektor :not(..) może nie być wystarczająco precyzyjny, możesz dodać drugi selektor, aby użyć domieszki `a11y-reset`, który spróbuje anulować test w twoim drugim przypadku. Ale kilka stylów z oryginalnej strony zostanie zastąpionych.
+Gdy selektor `:not(..)` może nie być wystarczająco precyzyjny, możesz dodać drugi selektor, aby użyć domieszki `a11y-reset`, który spróbuje anulować test w twoim drugim przypadku. Ale kilka stylów z&nbsp;oryginalnej strony zostanie zastąpionych.
 
 ```scss
 button:not([type]):not([form]):not([formaction]):not([formtarget]) {
@@ -81,9 +81,9 @@ Każdy test ma swój własny komunikat, aby informować i pomagać programistom 
 
 Możesz użyć funkcji CSS `attr(..)` w komunikatach, aby pokazać rzeczywistą wartość atrybutu.
 
-Oto przykład z [`locales/en.json`](https://github.com/lepszyweb/a11y.css/blob/master/locales/en.json):
+Oto przykład z [`locales/pl.json`](https://github.com/lepszyweb/a11y.css/blob/master/locales/pl.json):
 
 ```json
-"advice:duplicate-roles": "ARIA role attr(role) should be unique, but this one is the second!",
+"advice:duplicate-roles": "Element może mieć tylko jeden atrybut ARIA attr(role), a w tym przypadku ma dwa!",
 ```
 
