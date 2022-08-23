@@ -1,12 +1,12 @@
+## Liczniki
 
-## Counters
+Liczniki CSS są inkrementowane przy każdym błędzie/poradzie/ostrzeżeniu, a wyniki są wyświetlane za pomocą `body::after`. Ponieważ jest dodawany przez CSS, jest to w zasadzie fałszywa treść, który jest dobra, ponieważ nie jest niczym więcej niż wizualną wskazówką dla dewelopera, aby zobaczyć, co się dzieje. Pojawi się ona w lewej dolnej części Twojej strony :)
 
-CSS counters are incremented on each error/advice/warning and results are displayed with `body::after`. Since it is added through CSS, it is basically fake-content which is good since it is no more than visual indication for the developer to see what’s going on. It will appear on the bottom left side of your page. :)
+## Elementy samozamykające lub zastąpione
 
-## Void or replaced elements
+Znaczniki samozamykające (a.k.a. elementy void) nie pozwalają na generowanie treści poprzez pseudoelementy. Tak więc błędy lub cokolwiek będą poprawnie wyświetlane, ale nie wiadomość na hover. Biorąc to pod uwagę, powinien być dostępny do konsultacji z dowolnym czytnikiem DOM (DevTools, Firebug lub cokolwiek).
+Oto dotknięte znaczniki samozamykające:
 
-Self-closing tags (a.k.a. void elements) do not allow generated content through pseudo-elements. Thus, errors or whatever will correctly be displayed, but not the message on hover. That being said, it should be available for consultation with any DOM reader (DevTools, Firebug or whatever).
-Here are affected self-closing tags:
 
  * `<area />`
  * `<base />`
@@ -24,6 +24,9 @@ Here are affected self-closing tags:
  * `<source />`
  * `<track />`
  * `<wbr />`
- * `<textarea>`, `<select>`, `<svg>`, `<audio>`, `<video>` and `<iframe>` aren't void tags but can't contain pseudo-elements as they are replaced elements. Take a look at [What The Heck Is A Replaced Element?](https://thenewcode.com/461/What-The-Heck-Is-A-Replaced-Element) by [@dudleystorey](https://twitter.com/dudleystorey).
+ * `<textarea>`, `<select>`, `<svg>`, `<audio>`, `<video>` oraz `<iframe>` nie są znacznikami void, ale nie mogą zawierać pseudoelementów, ponieważ są to elementy zastąpione. Spójrz na [ Co to jest element zastąpiony?](https://thenewcode.com/461/What-The-Heck-Is-A-Replaced-Element) autorstwa [@dudleystorey](https://twitter.com/dudleystorey).
 
- *Issue [#7](https://github.com/ffoodd/a11y.css/issues/7) opened by [@7studio](https://twitter.com/7studio) suggested a decent work-around to display messages for those tags, as long as they are followed by a non-self-closing element. Still better than nothing.*
+ *Problem [#7](https://github.com/ffoodd/a11y.css/issues/7) otwarty przez [@7studio](https://twitter.com/7studio) zasugerował przyzwoite obejście, aby wyświetlić wiadomości dla tych znaczników, o ile po nich następuje element nie samozamykający się. Nadal jest to lepsze niż nic.*
+ 
+ 
+ 
