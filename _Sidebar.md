@@ -1,24 +1,24 @@
 # Polski
 
-* [Start](https://github.com/lepszyweb/a11y.css/wiki)
-* [Wykorzystanie](wykorzystanie)
-  * [Dostosowanie](dostosowanie)
-  * [Projekty korzystające z a11y.css](projekty-korzsytajace-z-a11y.css)
-  * [Przypadki skrajne i znane problemy](przypadki-skrajne-i-znane-problemy)
+* [Start](Start)
+* [Wykorzystanie](Wykorzystanie)
+  * [Dostosowanie](Dostosowanie)
+  * [Projekty korzystające z a11y.css](Projekty-korzsytajace-z-a11y.css)
+  * [Przypadki skrajne i znane problemy](Przypadki-skrajne-i-znane-problemy)
 * Wkład
-  * [Opracowanie](opracowanie)
-  * [Dokumentacja](dokumentacja)
-  * [Tłumaczenia](tlumaczenia)
-* [Rozsdzerzenia przeglądarek](rozszerzenia-przegladarek)
-  * [Lokalizacja](lokalizacja)
-  * [Opracowanie](opracowanie-rozszerzen)
-  * [Testowanie lokalnie](testowanie-lokalnie)
-* [Podziękowania](podziekowania)
+  * [Opracowanie](Opracowanie)
+  * [Dokumentacja](Dokumentacja)
+  * [Tłumaczenia](Tlumaczenia)
+* [Rozsdzerzenia przeglądarek](Rozszerzenia-przegladarek)
+  * [Lokalizacja](Lokalizacja)
+  * [Opracowanie](Opracowanie-rozszerzen)
+  * [Testowanie lokalnie](Testowanie-lokalnie)
+* [Podziękowania](Podziekowania)
 
 
 # English
 
-* [Home](https://github.com/lepszyweb/a11y.css/wiki)
+* [Home](Home)
 * [Usage](Usage)
   * [Customise](Customise)
   * [Projects using a11y.css](Projects-using-a11y.css)
